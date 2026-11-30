@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 
 class CustomCardTipo2 extends StatelessWidget {
-  const new({
-    super.key,
-  });
+  final String imageUrl;
+  final String? nombre; //No es obligatorio
+  const CustomCardTipo2({super.key, required this.imageUrl, this.nombre});
 
   @override
   Widget build(BuildContext context) {
@@ -20,18 +20,21 @@ class CustomCardTipo2 extends StatelessWidget {
           )*/
           FadeInImage(
             placeholder: AssetImage('assets/jar-loading.gif'), 
-            image: NetworkImage('https://www.viajes4patas.com/images/jblog1/mobile/v4p-612-raza-san-bernardo-1.jpg'),
+            image: NetworkImage(imageUrl),
             //width: 250,
             width: double.infinity, //anchura fija
             height: 350, //altura fija
             fit:  BoxFit.cover, //Recorta imagen automaricamente y la ajusta
             fadeInDuration: Duration(milliseconds: 1000),
           ),
-          Container(
-            alignment: AlignmentDirectional.centerEnd,
-            padding: EdgeInsets.only(top:10, bottom: 10, right: 10),
-            child: Text('San Bernardo')
-          )
+          if(nombre!=null)
+            Container(
+              alignment: AlignmentDirectional.centerEnd,
+              padding: EdgeInsets.only(top:10, bottom: 10, right: 10),
+              child: Text(nombre?? 'Perro desconocido')
+            )
+          
+          
         ],
       ),
     );
