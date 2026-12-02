@@ -30,7 +30,21 @@ class AppTheme {
             )
             
           )
+        ),
+        //El themeData se aplica a la clase entera y el theme solo al widget 
+        inputDecorationTheme: InputDecorationTheme(
+          floatingLabelStyle: TextStyle(color: primary),
+          enabledBorder: OutlineInputBorder( //Cuando tengo un input sin el foco
+            borderSide: BorderSide(color: primary),
+            borderRadius: BorderRadius.only(bottomLeft: Radius.circular(20), topRight: Radius.circular(20)),
+          ),
+          focusedBorder: OutlineInputBorder( //Cuando tengo un input con el foco
+            borderSide: BorderSide(color: primary),
+            borderRadius: BorderRadius.only(bottomLeft: Radius.circular(20), topRight: Radius.circular(20)),
+          ),
+          border: OutlineInputBorder(
+            borderRadius: BorderRadius.only(bottomLeft: Radius.circular(20), topRight: Radius.circular(20)),
+          ),
         )
-        
       );
 }

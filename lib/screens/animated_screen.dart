@@ -39,6 +39,7 @@ class _AnimatedScreenState extends State<AnimatedScreen> {
           _width=Random().nextDouble() * 300;
           _height=Random().nextDouble() * 300;
           _color=Color.fromARGB(Random().nextInt(255), Random().nextInt(255), Random().nextInt(255), Random().nextInt(255));
+          _borderRadius=BorderRadiusGeometry.circular(Random().nextDouble()*100);
           setState(() {
             
           });

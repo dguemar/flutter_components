@@ -1,4 +1,5 @@
 import 'package:flutter_components/models/models.dart';
+import 'package:flutter_components/screens/listview_builder_screen.dart';
 import 'package:flutter_components/screens/screens.dart';
 import 'package:flutter/material.dart';
 
@@ -13,7 +14,9 @@ class AppRoutes {
     MenuOption(route: 'card', icon: Icons.card_giftcard_outlined, name: 'Tarjetas (cards)', screen: CardScreen()),
     MenuOption(route: 'avatar', icon: Icons.supervised_user_circle_outlined, name: 'Avatar', screen: AvatarScreen()),
     MenuOption(route: 'animated', icon: Icons.animation_outlined, name: 'Animated Container', screen: AnimatedScreen()),
-
+    MenuOption(route: 'inputs', icon: Icons.input_outlined, name: 'Formularios', screen: InputsScreen()),
+    MenuOption(route: 'slider', icon: Icons.slideshow, name: 'Sliders y Checks', screen: SliderScreen()),
+    MenuOption(route: 'listviewbuilder', icon: Icons.image_rounded, name: 'Scroll infinito', screen: ListViewBuilderScreen()),
   ];
 
   static Map<String, Widget Function(BuildContext)> getAppRoutes(){
