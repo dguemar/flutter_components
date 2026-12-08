@@ -21,7 +21,7 @@ class CustomTextFormField extends StatelessWidget {
   Widget build(BuildContext context) {
     return TextFormField(
       autofocus: true, //Pone el foco en el primer campo del formulario
-      //initialValue: 'Jason Duval',
+      //initialValue: 'Jason Duval', 
       textCapitalization: TextCapitalization.words, //Cada vez que pongo un espacio me pone la primera letra de la siguiente palabra en mayúscula
       keyboardType: keyboardType,
       obscureText: obscureText,
@@ -33,7 +33,7 @@ class CustomTextFormField extends StatelessWidget {
       },
       autovalidateMode: AutovalidateMode.onUserInteraction,
       decoration: InputDecoration(
-        hintText: hintText,
+        hintText: hintText, //Texto que aparece de fondo en el input
         labelText: labelText,
         helperText: helperText,
         suffixIcon: Icon(suffixIcon), //Lo pone a la derecha

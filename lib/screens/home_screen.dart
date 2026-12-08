@@ -14,9 +14,10 @@ class HomeScreen extends StatelessWidget {
         //backgroundColor: Colors.blue,
       ),
       body: ListView.separated(
-        itemBuilder: (context, index) => ListTile(
+        itemBuilder: (context, index) => ListTile( //Dibuja cada fila
           leading: Icon(AppRoutes.MenuOptions[index].icon),
-    
+          //trailing lo coloca al final
+
           title: Text(AppRoutes.MenuOptions[index].name),
           onTap: () {
             //final route = MaterialPageRoute(builder: (context) => Listview1Screen());
@@ -24,7 +25,7 @@ class HomeScreen extends StatelessWidget {
           },
         ), 
         separatorBuilder: (context, index) => Divider(), 
-        itemCount: AppRoutes.MenuOptions.length,
+        itemCount: AppRoutes.MenuOptions.length, //Cuántos elementos hay
         ),
     );
   }

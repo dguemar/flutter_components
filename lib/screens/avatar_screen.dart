@@ -9,7 +9,7 @@ class AvatarScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         title: Text('Avatar'),
-        actions: [
+        actions: [ //Lista de widgets que Flutter coloca al lado derecho
           Padding(
             padding: const EdgeInsets.all(8.0),
             child: CircleAvatar(

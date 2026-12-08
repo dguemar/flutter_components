@@ -8,7 +8,7 @@ class InputsScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
 
-    final myFormKey=GlobalKey<FormState>();
+    final myFormKey=GlobalKey<FormState>(); //Guarda el estado interno del widget From y lo necesitamos para validar todos los campos del formuladrio a la vez desde el botón
 
     final Map<String, String> formValues= {
       'nombre': 'Jason',
