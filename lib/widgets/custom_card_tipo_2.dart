@@ -31,7 +31,7 @@ class CustomCardTipo2 extends StatelessWidget {
             Container(
               alignment: AlignmentDirectional.centerEnd,
               padding: EdgeInsets.only(top:10, bottom: 10, right: 10),
-              child: Text(nombre?? 'Perro desconocido')
+              child: Text(nombre ?? 'Perro desconocido')
             )
           
           

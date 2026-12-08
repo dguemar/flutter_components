@@ -21,6 +21,7 @@ class HomeScreen extends StatelessWidget {
           title: Text(AppRoutes.MenuOptions[index].name),
           onTap: () {
             //final route = MaterialPageRoute(builder: (context) => Listview1Screen());
+            //Navigator.push(context, MaterialPageRoute(builder: (context) => Listview1Screen());
             Navigator.pushNamed(context, AppRoutes.MenuOptions[index].route);
           },
         ), 

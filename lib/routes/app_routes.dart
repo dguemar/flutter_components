@@ -6,6 +6,10 @@ import 'package:flutter/material.dart';
 class AppRoutes {
   static const initialRoute = 'home';
 
+  static final routes = <String, WidgetBuilder>{
+    'registro': (context) => const ReRegistroScreen(),
+  };
+
   static final MenuOptions = <MenuOption>[
     MenuOption(route: 'home', icon: Icons.home_outlined, name: 'Home Screen', screen: HomeScreen()),
     MenuOption(route: 'listview1', icon: Icons.list_alt_outlined, name: 'Listview tipo 1', screen: Listview1Screen()),
@@ -17,6 +21,7 @@ class AppRoutes {
     MenuOption(route: 'inputs', icon: Icons.input_outlined, name: 'Formularios', screen: InputsScreen()),
     MenuOption(route: 'slider', icon: Icons.slideshow, name: 'Sliders y Checks', screen: SliderScreen()),
     MenuOption(route: 'listviewbuilder', icon: Icons.image_rounded, name: 'Scroll infinito', screen: ListViewBuilderScreen()),
+    MenuOption(route: 'repaso', icon: Icons.image_rounded, name: 'App de repaso', screen: ReHomeScreen()),
   ];
 
   static Map<String, Widget Function(BuildContext)> getAppRoutes(){
@@ -37,3 +42,17 @@ class AppRoutes {
       }
 
 }
+/*class AppRoutes {
+
+  static const initialRoute = '/login';
+
+  static final routes = <String, WidgetBuilder>{
+    '/login': (context) => const LoginScreen(),
+    '/register': (context) => const RegisterScreen(),
+    '/home': (context) => const HomeScreen(),
+    '/profile': (context) => const ProfileScreen(),
+  };
+
+}
+}*/
+//Luego Navigator.pushNamed(context, '/home');
